@@ -6,7 +6,7 @@
     {
       "name": "موجة",
       "icon": "📡",
-      "version": "0.9.4",
+      "version": "0.12.0",
       "desc": "بث مباشر وراديو وأفلام ومسلسلات مجانية، ومعاها قايمتك الخاصة.",
       "apk": "https://mawja.surge.sh/mawja.apk",
       "short": "mawja.surge.sh/m.apk",
@@ -66,12 +66,11 @@
   ],
   "apps": {
     "app.iptvplayer": {
-      "versionCode": 25,
-      "versionName": "0.9.4",
+      "versionCode": 26,
+      "versionName": "0.12.0",
       "apkUrl": "https://mawja.surge.sh/mawja.apk",
       "notes": {
-        "ar": "تعديل بيانات السيرفر، زرار المفضلة داخل المشغل، أزرار المشغل تحت، ملء الشاشة بدون فقد جودة، إنجليزي/عربي، والتطبيق يفتح على آخر قناة شغلتها",
-        "en": "Edit server details, a favorites button inside the player, player buttons at the bottom, full screen without quality loss, English/Arabic, and the app opens on the last channel you played"
+        "ar": "تصميم جديد بالكامل بهوية موجة: شريط تنقل بـ6 أقسام، كروت قنوات مع شريط تقدّم البرنامج، مشغّل بشريط علوي، مشغّل مصغّر داخل التطبيق، شاشة مقسومة لقناتين في الوضع الأفقي، ترتيب وإخفاء الأقسام، نسخة احتياطية واسترجاع. الإعدادات والسيرفرات محفوظة."
       },
       "windowsVersionCode": 39,
       "windowsVersionName": "0.11.2",
