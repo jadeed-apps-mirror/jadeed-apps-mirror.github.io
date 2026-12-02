@@ -1,0 +1,31 @@
+name: mirror-installers
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: download from surge, verify, publish as release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          mkdir -p /tmp/dl && cd /tmp/dl
+          while read -r sha url; do
+            [ -z "$sha" ] && continue
+            f=$(basename "$url")
+            ok=0
+            for i in 1 2 3 4 5; do
+              curl -sS -L -m 300 -o "$f" "$url" || true
+              if [ "$(sha256sum "$f" | cut -d' ' -f1)" = "$sha" ]; then ok=1; break; fi
+              sleep 5
+            done
+            [ "$ok" = 1 ] || { echo "CHECKSUM FAIL $f"; exit 1; }
+            echo "verified $f"
+          done < "$GITHUB_WORKSPACE/installers.txt"
+          cd "$GITHUB_WORKSPACE"
+          gh release view installers >/dev/null 2>&1 || gh release create installers --title "Installers and APKs (mirror)" --notes "Mirror of installers and APKs. Files verified by sha256 against the surge originals."
+          gh release upload installers /tmp/dl/* --clobber
