@@ -1,0 +1,147 @@
+{
+  "title": "تطبيقات جديد × جديد",
+  "subtitle": "حمّل تطبيقاتنا مجانًا. اختار التطبيق واضغط تحميل.",
+  "hubCode": "7083751",
+  "catalog": [
+    {
+      "name": "موجة",
+      "icon": "📡",
+      "version": "0.9.4",
+      "desc": "بث مباشر وراديو وأفلام ومسلسلات مجانية، ومعاها قايمتك الخاصة.",
+      "apk": "https://mawja.surge.sh/mawja.apk",
+      "short": "mawja.surge.sh/m.apk",
+      "page": "https://mawja.surge.sh/",
+      "code": "7729220"
+    },
+    {
+      "name": "القرآن",
+      "icon": "📖",
+      "version": "4.2",
+      "desc": "تطبيق القرآن الكريم من صفحة جديد × جديد.",
+      "apk": "https://quran-jadeed.surge.sh/quran.apk",
+      "short": "quran-jadeed.surge.sh/q.apk",
+      "page": "https://quran-jadeed.surge.sh/",
+      "code": "4585899"
+    },
+    {
+      "name": "سؤال اليوم",
+      "icon": "❓",
+      "version": "1.4.1",
+      "desc": "لعبة أسئلة وأجوبة يومية بالعربي والإنجليزي، في ١٢ قسم.",
+      "apk": "https://sual-alyoum.surge.sh/sual-alyoum.apk",
+      "short": "sual-alyoum.surge.sh/s.apk",
+      "page": "https://sual-alyoum.surge.sh/",
+      "code": "2437783"
+    },
+    {
+      "name": "محوّل الملفات",
+      "icon": "🔄",
+      "version": "1.4",
+      "desc": "حوّل الصور بين الصيغ، والصور إلى PDF، وPDF إلى Word. كله بدون إنترنت.",
+      "apk": "https://converter-jadeed.surge.sh/converter.apk",
+      "short": "converter-jadeed.surge.sh/c.apk",
+      "page": "https://converter-jadeed.surge.sh/",
+      "code": "7500409"
+    },
+    {
+      "name": "راديو جديد",
+      "icon": "📻",
+      "version": "2.5",
+      "desc": "راديو جديد: تطبيق إذاعات من صفحة جديد × جديد.",
+      "apk": "https://radio-jadeed.surge.sh/radio.apk",
+      "short": "radio-jadeed.surge.sh/r.apk",
+      "page": "https://radio-jadeed.surge.sh/",
+      "code": "3488928"
+    },
+    {
+      "name": "شاشة جديد",
+      "icon": "📺",
+      "version": "1.0.3",
+      "desc": "قنوات وراديو وأفلام مجانية ومعلنة في تطبيق لوحده.",
+      "apk": "https://shasha-jadeed.surge.sh/free.apk",
+      "short": "shasha-jadeed.surge.sh/f.apk",
+      "page": "https://shasha-jadeed.surge.sh/",
+      "code": "1959826"
+    }
+  ],
+  "apps": {
+    "app.iptvplayer": {
+      "versionCode": 25,
+      "versionName": "0.9.4",
+      "apkUrl": "https://mawja.surge.sh/mawja.apk",
+      "notes": {
+        "ar": "تعديل بيانات السيرفر، زرار المفضلة داخل المشغل، أزرار المشغل تحت، ملء الشاشة بدون فقد جودة، إنجليزي/عربي، والتطبيق يفتح على آخر قناة شغلتها",
+        "en": "Edit server details, a favorites button inside the player, player buttons at the bottom, full screen without quality loss, English/Arabic, and the app opens on the last channel you played"
+      },
+      "windowsVersionCode": 38,
+      "windowsVersionName": "0.11.1",
+      "windowsUrl": "https://mawja.surge.sh/Mawja-Windows.zip",
+      "windowsSetupUrl": "https://mawja.surge.sh/Mawja-Setup-0.10.4.exe",
+      "windowsPayloadUrl": "https://mawja.surge.sh/mawja-windows-payload.zip",
+      "windowsPayloadSha256": "de83c966abcb167ad86c8bb7f937536dffd79c0e5d0b0334cc1ece1cae3c3590",
+      "windowsNotes": "زرار قائمة القنوات جوه ملء الشاشة (الأقسام والقنوات فوق الفيديو، القناة الحالية معلّمة، وتبدّل القناة من غير ما تخرج من ملء الشاشة)، ودليل القنوات: اسم البرنامج الحالي وشريط تقدم تحت كل قناة"
+    },
+    "com.jadeed.quran": {
+      "versionCode": 24,
+      "versionName": "4.2",
+      "apkUrl": "https://quran-jadeed.surge.sh/quran.apk",
+      "notes": {
+        "ar": "شريط تشغيل جديد زي الراديو + زر الصوت (ضغطة = كتم/فتح، ضغط مطوّل = شريط رأسي لرفع وخفض الصوت) + التاريخ الهجري وعدّاد الصلوات",
+        "en": "Update checks now run automatically while you use the app · The check button shows the result · Larger text in lists · A 🔊 button for each dhikr"
+      },
+      "windowsVersionCode": 47,
+      "windowsVersionName": "4.1.7-win",
+      "windowsUrl": "https://quran-jadeed.surge.sh/quran-windows.zip",
+      "windowsSetupUrl": "https://quran-jadeed.surge.sh/Quran-Setup.exe",
+      "windowsPayloadUrl": "https://quran-jadeed.surge.sh/quran-windows-payload.zip",
+      "windowsPayloadSha256": "f267d15dd51a17066ed9e2e3314a0953029e25695b244af65bdbd02847cf6b7a",
+      "windowsNotes": "نفس شريط الراديو وزر الصوت الجديد + إعدادات الشريط الصغير"
+    },
+    "com.jadeed.converter": {
+      "versionCode": 5,
+      "versionName": "1.4",
+      "apkUrl": "https://converter-jadeed.surge.sh/converter.apk",
+      "notes": {
+        "ar": "- زر تواصل معنا\n- عداد مجهول للاستخدام\n- ثيمات جديدة",
+        "en": "- Contact us button\n- Anonymous usage counter\n- New themes"
+      },
+      "windowsVersionCode": 12,
+      "windowsVersionName": "1.5.2-win",
+      "windowsUrl": "https://converter-jadeed.surge.sh/converter-setup.exe",
+      "windowsSetupUrl": "https://converter-jadeed.surge.sh/converter-setup.exe",
+      "windowsPortableUrl": "https://converter-jadeed.surge.sh/converter-windows.zip",
+      "windowsPayloadUrl": "https://converter-jadeed.surge.sh/converter-windows-payload.zip",
+      "windowsPayloadSha256": "49739a51aa2cda5a221458507e45e33cde6afa552ca715a3a286562c33939889",
+      "windowsNotes": {
+        "ar": "- إصلاح تكرار النوافذ عند التحديث\n- التحديث يعمل بدون أي نافذة سوداء\n- أيقونة التطبيق وسطر الإصدار",
+        "en": "- Fixed duplicate windows on update\n- No black console window during update\n- App icon and version line"
+      }
+    },
+    "com.jadeed.radio": {
+      "versionCode": 18,
+      "versionName": "2.5",
+      "apkUrl": "https://radio-jadeed.surge.sh/radio.apk",
+      "notes": {
+        "ar": "لوجو/غلاف خلف الشريط العايم مع وصف متحرك، وصف في إشعار الأندرويد، خط Tajawal، 5 مسلسلات رسمية من بودكاست مصر، أسهم وسحب لصف القوائم الفرعي، زرار الصوت ميوت، وتحديث تلقائي كل 6 ساعات."
+      },
+      "windowsUrl": "https://radio-jadeed.surge.sh/radio-windows.zip",
+      "windowsVersionCode": 25,
+      "windowsVersionName": "2.6.0",
+      "windowsSetupUrl": "https://radio-jadeed.surge.sh/Radio-Jadeed-Setup-2.3.6.exe",
+      "windowsPayloadUrl": "https://radio-jadeed.surge.sh/radio-windows-payload.zip",
+      "windowsPayloadSha256": "2e2d91c7c13e28ef6477a180b05b2696cda64770d9543623b2de4b0af5264714",
+      "windowsNotes": {
+        "ar": "إصلاح مسار التحديث، وتحديث تلقائي يتم لما يتوقف الصوت ويفتح التطبيق لوحده. بالإضافة لكل جديد 2.5: أغلفة وشريط متحرك وخط Tajawal و5 مسلسلات رسمية من بودكاست مصر وزر كتم وفحص كل 6 ساعات."
+      }
+    },
+    "app.jadeed.free": {
+      "versionCode": 4,
+      "versionName": "1.0.3",
+      "apkUrl": "https://shasha-jadeed.surge.sh/free.apk",
+      "notes": {
+        "ar": "زرار المفضلة داخل المشغل، أزرار المشغل تحت، ملء الشاشة بدون فقد جودة، إنجليزي/عربي، والتطبيق يفتح على آخر قناة شغلتها",
+        "en": "A favorites button inside the player, player buttons at the bottom, full screen without quality loss, English/Arabic, and the app opens on the last channel you played"
+      }
+    }
+  }
+}
