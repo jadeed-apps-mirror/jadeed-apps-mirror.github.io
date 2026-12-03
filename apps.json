@@ -46,7 +46,7 @@
     {
       "name": "راديو جديد",
       "icon": "📻",
-      "version": "2.8",
+      "version": "2.9",
       "desc": "راديو جديد: تطبيق إذاعات من صفحة جديد × جديد.",
       "apk": "https://radio-jadeed.surge.sh/radio.apk",
       "short": "radio-jadeed.surge.sh/r.apk",
@@ -116,11 +116,11 @@
       }
     },
     "com.jadeed.radio": {
-      "versionCode": 21,
-      "versionName": "2.8",
+      "versionCode": 22,
+      "versionName": "2.9",
       "apkUrl": "https://radio-jadeed.surge.sh/radio.apk",
       "notes": {
-        "ar": "أيقونة جديدة (سماعة)، زرّا السابق والتالي بشكل جديد، مشاركة التطبيق وقائمة تطبيقاتنا في الإعدادات، شعارات رسمية لبعض المحطات وصور موحدة لباقي المحطات والمشايخ، وإصلاح رقم الإصدار."
+        "ar": "شريط تقديم وتأخير للمسلسلات والتمثيليات، وعلامة مباشر للمحطات، وترتيب جديد لأزرار الأعلى، ورسالة واضحة لزر التواصل."
       },
       "windowsUrl": "https://radio-jadeed.surge.sh/Radio-Jadeed-Setup-2.7.0.exe",
       "windowsVersionCode": 26,
