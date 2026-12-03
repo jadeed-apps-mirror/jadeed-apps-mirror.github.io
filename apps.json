@@ -140,6 +140,11 @@
         "ar": "زرار المفضلة داخل المشغل، أزرار المشغل تحت، ملء الشاشة بدون فقد جودة، إنجليزي/عربي، والتطبيق يفتح على آخر قناة شغلتها",
         "en": "A favorites button inside the player, player buttons at the bottom, full screen without quality loss, English/Arabic, and the app opens on the last channel you played"
       }
+    },
+    "com.jadeed.quiz": {
+      "versionCode": 9,
+      "versionName": "1.4.1",
+      "apkUrl": "https://sual-alyoum.surge.sh/sual-alyoum.apk"
     }
   }
 }
