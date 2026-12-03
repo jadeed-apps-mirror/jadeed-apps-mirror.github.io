@@ -16,7 +16,7 @@
     {
       "name": "القرآن",
       "icon": "📖",
-      "version": "4.4.2",
+      "version": "4.4.3",
       "desc": "تطبيق القرآن الكريم من صفحة جديد × جديد.",
       "apk": "https://quran-jadeed.surge.sh/quran.apk",
       "short": "quran-jadeed.surge.sh/q.apk",
@@ -81,11 +81,11 @@
       "windowsNotes": "التحديثات بتتنزل وتتطبق لوحدها وبيتقفل ويتفتح تلقائي. مش بيقطع أي قناة شغالة، بيستنى لحد ما توقف."
     },
     "com.jadeed.quran": {
-      "versionCode": 29,
-      "versionName": "4.4.2",
+      "versionCode": 30,
+      "versionName": "4.4.3",
       "apkUrl": "https://quran-jadeed.surge.sh/quran.apk",
       "notes": {
-        "ar": "فتح على الرئيسية دايماً وإصلاح بدء الصوت"
+        "ar": "إصلاح تشغيل الإذاعات وتبديل المشغل"
       },
       "windowsVersionCode": 48,
       "windowsVersionName": "4.1.8-win",
