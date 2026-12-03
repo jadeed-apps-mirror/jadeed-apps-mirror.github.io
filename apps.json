@@ -46,7 +46,7 @@
     {
       "name": "راديو جديد",
       "icon": "📻",
-      "version": "2.5",
+      "version": "2.6",
       "desc": "راديو جديد: تطبيق إذاعات من صفحة جديد × جديد.",
       "apk": "https://radio-jadeed.surge.sh/radio.apk",
       "short": "radio-jadeed.surge.sh/r.apk",
@@ -116,20 +116,20 @@
       }
     },
     "com.jadeed.radio": {
-      "versionCode": 18,
-      "versionName": "2.5",
+      "versionCode": 19,
+      "versionName": "2.6",
       "apkUrl": "https://radio-jadeed.surge.sh/radio.apk",
       "notes": {
-        "ar": "لوجو/غلاف خلف الشريط العايم مع وصف متحرك، وصف في إشعار الأندرويد، خط Tajawal، 5 مسلسلات رسمية من بودكاست مصر، أسهم وسحب لصف القوائم الفرعي، زرار الصوت ميوت، وتحديث تلقائي كل 6 ساعات."
+        "ar": "شعارات المحطات الرسمية في القايمة والإشعارات • صور المسلسلات في الدراما • زرار صوت منفصل للكتم وآخر للمستوى • أزرار المشغل بمقاس واحد • رفع صوت الموبايل يلغي الكتم تلقائيًا"
       },
-      "windowsUrl": "https://radio-jadeed.surge.sh/Radio-Jadeed-Setup-2.6.0.exe",
-      "windowsVersionCode": 25,
-      "windowsVersionName": "2.6.0",
-      "windowsSetupUrl": "https://radio-jadeed.surge.sh/Radio-Jadeed-Setup-2.6.0.exe",
+      "windowsUrl": "https://radio-jadeed.surge.sh/Radio-Jadeed-Setup-2.7.0.exe",
+      "windowsVersionCode": 26,
+      "windowsVersionName": "2.7.0",
+      "windowsSetupUrl": "https://radio-jadeed.surge.sh/Radio-Jadeed-Setup-2.7.0.exe",
       "windowsPayloadUrl": "https://radio-jadeed.surge.sh/radio-windows-payload.zip",
-      "windowsPayloadSha256": "2e2d91c7c13e28ef6477a180b05b2696cda64770d9543623b2de4b0af5264714",
+      "windowsPayloadSha256": "91239598da5094f330f9b1c4fea9d25bea19d0badd7ac57b949fe87f8757ce3b",
       "windowsNotes": {
-        "ar": "إصلاح مسار التحديث، وتحديث تلقائي يتم لما يتوقف الصوت ويفتح التطبيق لوحده. بالإضافة لكل جديد 2.5: أغلفة وشريط متحرك وخط Tajawal و5 مسلسلات رسمية من بودكاست مصر وزر كتم وفحص كل 6 ساعات."
+        "ar": "شعارات المحطات الرسمية في القايمة والشريط العايم • صور المسلسلات في الدراما"
       }
     },
     "app.jadeed.free": {
