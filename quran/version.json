@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "4.3.1",
-  "notes": "إصلاح تنبيهات الأذكار، أذان بثلاثة أصوات، فتح على الرئيسية، لوجو جديد",
+  "versionCode": 27,
+  "versionName": "4.4.0",
+  "notes": "تبويب إذاعات القرآن 59 محطة، خط Cairo في كل التطبيق، قايمة القراء جانبية، صورة القارئ كخلفية",
   "apk": "https://quran-jadeed.surge.sh/quran.apk"
 }
