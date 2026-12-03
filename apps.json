@@ -46,7 +46,7 @@
     {
       "name": "راديو جديد",
       "icon": "📻",
-      "version": "2.10",
+      "version": "2.11",
       "desc": "راديو جديد: تطبيق إذاعات من صفحة جديد × جديد.",
       "apk": "https://radio-jadeed.surge.sh/radio.apk",
       "short": "radio-jadeed.surge.sh/r.apk",
@@ -116,20 +116,20 @@
       }
     },
     "com.jadeed.radio": {
-      "versionCode": 23,
-      "versionName": "2.10",
+      "versionCode": 24,
+      "versionName": "2.11",
       "apkUrl": "https://radio-jadeed.surge.sh/radio.apk",
       "notes": {
-        "ar": "قائمة جانبية جديدة فيها كل حاجة: المحطات، الثيمات، المشاركة، التواصل، وتطبيقات جديد × جديد · حذف محطة أيام قديمة المتوقفة (97 محطة) · على ويندوز: نفس شكل وسلوك أندرويد بالكامل"
+        "ar": "الهيدر أصبح أبسط: القائمة الجانبية فيها كل شيء · ضغطة واحدة تشغّل المحطة (أندرويد) · إصلاح عداد كل تبويب ليظهر عدده الحقيقي"
       },
-      "windowsUrl": "https://radio-jadeed.surge.sh/Radio-Jadeed-Setup-2.10.0.exe",
-      "windowsVersionCode": 27,
-      "windowsVersionName": "2.10.0",
-      "windowsSetupUrl": "https://radio-jadeed.surge.sh/Radio-Jadeed-Setup-2.10.0.exe",
+      "windowsUrl": "https://radio-jadeed.surge.sh/Radio-Jadeed-Setup-2.11.0.exe",
+      "windowsVersionCode": 28,
+      "windowsVersionName": "2.11.0",
+      "windowsSetupUrl": "https://radio-jadeed.surge.sh/Radio-Jadeed-Setup-2.11.0.exe",
       "windowsPayloadUrl": "https://radio-jadeed.surge.sh/radio-windows-payload.zip",
-      "windowsPayloadSha256": "a38ab187c3636621fdf15af8e1c80e710710c45de9d749b7dd0d8630dba3c914",
+      "windowsPayloadSha256": "97c3a70d050415c4250438dc6fd0d02f6c6a2e3cd5d79eb68becba0ecca721df",
       "windowsNotes": {
-        "ar": "قائمة جانبية جديدة فيها كل حاجة: المحطات، الثيمات، المشاركة، التواصل، وتطبيقات جديد × جديد · حذف محطة أيام قديمة المتوقفة (97 محطة) · على ويندوز: نفس شكل وسلوك أندرويد بالكامل"
+        "ar": "الهيدر أصبح أبسط: القائمة الجانبية فيها كل شيء · ضغطة واحدة تشغّل المحطة (أندرويد) · إصلاح عداد كل تبويب ليظهر عدده الحقيقي"
       }
     },
     "app.jadeed.free": {
