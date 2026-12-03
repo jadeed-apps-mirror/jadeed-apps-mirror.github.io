@@ -3,7 +3,7 @@ ea8466f396c0dc7564f191840954a04bf5e063e930addc44036f2478de5f0430 https://radio-j
 e703d48aea5687f308d376dbdc179f45b671a4f41b0e1e135fd236c4c1e1d066 https://radio-jadeed.surge.sh/radio.apk
 fa5fa9f709357642041ef57c318ffeb9ad2c71e30fe067362494a415ccd336d6 https://mawja.surge.sh/Mawja-Setup-0.11.2.exe
 cd1ff9d72097119b8cc5ba42c175afd2fc5e9e26184f4a3b8f52d14221ee7321 https://mawja.surge.sh/Mawja-Windows.zip
-30ad3c80612bb78fd19fc63c64c58abe4cb16adb02e02cf57828ac335eb020b3 https://mawja.surge.sh/mawja.apk
+4cff610c11167ae0f8a72bd4525ff5ae7a07ffd1ad04fd13d815c11e5eb7e0b0 https://mawja.surge.sh/mawja.apk
 3b8e6d290fd560b8b7d820f4cb3042dc441f140158109b95428c885c012fb9c1 https://quran-jadeed.surge.sh/Quran-Setup-4.1.8.exe
 282c79fde77c909c321b350b385311f7a4665eac67a0e13978a2575f7359bf09 https://quran-jadeed.surge.sh/quran-windows.zip
 eeb6aeb6688b7483ac91c57de027324eab4c40207ead24a9520f1e2311e7afe2 https://quran-jadeed.surge.sh/quran.apk
