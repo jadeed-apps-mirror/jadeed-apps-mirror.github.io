@@ -87,13 +87,13 @@
       "notes": {
         "ar": "إصلاح الانهيار، إصلاح أزرار الإشعار، رجوع الإذاعة المباشرة للبث بعد المكالمات، إيقاف الصوت عند تشغيل تطبيق آخر، منع التشغيل المزدوج، أذكار الصباح والمساء بزر تشغيل وإيقاف واختيار الأذكار، تحسينات أندرويد أوتو"
       },
-      "windowsVersionCode": 48,
-      "windowsVersionName": "4.1.8-win",
+      "windowsVersionCode": 49,
+      "windowsVersionName": "4.6.0-win",
       "windowsUrl": "https://quran-jadeed.surge.sh/Quran-Setup-4.1.8.exe",
       "windowsSetupUrl": "https://quran-jadeed.surge.sh/Quran-Setup-4.1.8.exe",
       "windowsPayloadUrl": "https://quran-jadeed.surge.sh/quran-windows-payload.zip",
-      "windowsPayloadSha256": "cd8fd861de1addea8b9e0e7d0f32c46bacc5b57fd56db158a02d7af91f482809",
-      "windowsNotes": "تحديث تلقائي: يتم تنزيل التحديثات في الخلفية وتثبيتها عند توقف التشغيل وإعادة فتح التطبيق تلقائيًا (مع خيار إيقافه من الإعدادات)."
+      "windowsPayloadSha256": "2e8d4208eb8355193b9d20ef7252e3587c2f1c9b4a6a35b929fba7fba30ff965",
+      "windowsNotes": "القرآن ويندوز: أذكار الصباح والمساء الجديدة، قسم الإذاعات، الخط والشعار الجديد"
     },
     "com.jadeed.converter": {
       "versionCode": 5,
