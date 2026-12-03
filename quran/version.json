@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "4.4.2",
-  "notes": "فتح على الرئيسية دايماً وإصلاح بدء الصوت",
+  "versionCode": 30,
+  "versionName": "4.4.3",
+  "notes": "إصلاح تشغيل الإذاعات وتبديل المشغل",
   "apk": "https://quran-jadeed.surge.sh/quran.apk"
 }
