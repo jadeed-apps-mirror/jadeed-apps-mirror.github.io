@@ -1,6 +1,6 @@
-08cfae2cd57a65caccaa42a4e47451aa104eb15d725a11237a84ff79ebd39d7f https://radio-jadeed.surge.sh/Radio-Jadeed-Setup-2.7.0.exe
+cd77d4712a4ac440fd2f9fffe5d5bffd5f357af441ed93b0b68c6194dcdad907 https://radio-jadeed.surge.sh/Radio-Jadeed-Setup-2.10.0.exe
 ea8466f396c0dc7564f191840954a04bf5e063e930addc44036f2478de5f0430 https://radio-jadeed.surge.sh/radio-windows.zip
-d1b358bd136b6e6464ec2d18139ce41630da027555f268cb33d6c957b9555dfc https://radio-jadeed.surge.sh/radio.apk
+982c13b8c7b4a98c21064179e419fbacdfa66405a623eb0322352edaab6f35b https://radio-jadeed.surge.sh/radio.apk
 fa5fa9f709357642041ef57c318ffeb9ad2c71e30fe067362494a415ccd336d6 https://mawja.surge.sh/Mawja-Setup-0.11.2.exe
 cd1ff9d72097119b8cc5ba42c175afd2fc5e9e26184f4a3b8f52d14221ee7321 https://mawja.surge.sh/Mawja-Windows.zip
 4cff610c11167ae0f8a72bd4525ff5ae7a07ffd1ad04fd13d815c11e5eb7e0b0 https://mawja.surge.sh/mawja.apk

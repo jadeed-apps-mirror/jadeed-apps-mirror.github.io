@@ -46,7 +46,7 @@
     {
       "name": "راديو جديد",
       "icon": "📻",
-      "version": "2.9",
+      "version": "2.10",
       "desc": "راديو جديد: تطبيق إذاعات من صفحة جديد × جديد.",
       "apk": "https://radio-jadeed.surge.sh/radio.apk",
       "short": "radio-jadeed.surge.sh/r.apk",
@@ -116,20 +116,20 @@
       }
     },
     "com.jadeed.radio": {
-      "versionCode": 22,
-      "versionName": "2.9",
+      "versionCode": 23,
+      "versionName": "2.10",
       "apkUrl": "https://radio-jadeed.surge.sh/radio.apk",
       "notes": {
-        "ar": "شريط تقديم وتأخير للمسلسلات والتمثيليات، وعلامة مباشر للمحطات، وترتيب جديد لأزرار الأعلى، ورسالة واضحة لزر التواصل."
+        "ar": "قائمة جانبية جديدة فيها كل حاجة: المحطات، الثيمات، المشاركة، التواصل، وتطبيقات جديد × جديد · حذف محطة أيام قديمة المتوقفة (97 محطة) · على ويندوز: نفس شكل وسلوك أندرويد بالكامل"
       },
-      "windowsUrl": "https://radio-jadeed.surge.sh/Radio-Jadeed-Setup-2.7.0.exe",
-      "windowsVersionCode": 26,
-      "windowsVersionName": "2.7.0",
-      "windowsSetupUrl": "https://radio-jadeed.surge.sh/Radio-Jadeed-Setup-2.7.0.exe",
+      "windowsUrl": "https://radio-jadeed.surge.sh/Radio-Jadeed-Setup-2.10.0.exe",
+      "windowsVersionCode": 27,
+      "windowsVersionName": "2.10.0",
+      "windowsSetupUrl": "https://radio-jadeed.surge.sh/Radio-Jadeed-Setup-2.10.0.exe",
       "windowsPayloadUrl": "https://radio-jadeed.surge.sh/radio-windows-payload.zip",
-      "windowsPayloadSha256": "91239598da5094f330f9b1c4fea9d25bea19d0badd7ac57b949fe87f8757ce3b",
+      "windowsPayloadSha256": "a38ab187c3636621fdf15af8e1c80e710710c45de9d749b7dd0d8630dba3c914",
       "windowsNotes": {
-        "ar": "شعارات المحطات الرسمية في القايمة والشريط العايم • صور المسلسلات في الدراما"
+        "ar": "قائمة جانبية جديدة فيها كل حاجة: المحطات، الثيمات، المشاركة، التواصل، وتطبيقات جديد × جديد · حذف محطة أيام قديمة المتوقفة (97 محطة) · على ويندوز: نفس شكل وسلوك أندرويد بالكامل"
       }
     },
     "app.jadeed.free": {
