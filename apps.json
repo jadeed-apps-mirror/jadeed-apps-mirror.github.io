@@ -6,7 +6,7 @@
     {
       "name": "موجة",
       "icon": "📡",
-      "version": "0.13.0",
+      "version": "0.13.1",
       "desc": "بث مباشر وراديو وأفلام ومسلسلات مجانية، ومعاها قايمتك الخاصة.",
       "apk": "https://mawja.surge.sh/mawja.apk",
       "short": "mawja.surge.sh/m.apk",
@@ -66,19 +66,19 @@
   ],
   "apps": {
     "app.iptvplayer": {
-      "versionCode": 32,
-      "versionName": "0.13.0",
+      "versionCode": 33,
+      "versionName": "0.13.1",
       "apkUrl": "https://mawja.surge.sh/mawja.apk",
       "notes": {
-        "ar": "موجة 0.13.0: تصميم جديد مطابق لنسخة ويندوز في كل الشاشات (الرئيسية، البث، الأفلام، المسلسلات، المشغل، التفاصيل). دليل البرامج EPG مع الآن والقادم وشريط التقدم، وشعارات القنوات وبوسترات الأفلام والمسلسلات. إصلاح: الصوت يتوقف عند الخروج من التطبيق، التطبيق يفتح على الرئيسية، وزر الرئيسية يخرج من القناة. التطبيق بالعرض فقط."
+        "ar": "موجة 0.13.1: شريط الصوت بيظهر بس لما تلمس حافة الشاشة الشمال. اتشال زرار المربع (إيقاف). الكنترول بيختفي لما التشغيل يبدأ، لمسة تظهرها 4 ثواني، ولمسة تانية وهي ظاهرة تفتح ملء الشاشة. شاشة اللايف: خط أصغر ومعاينة أكبر. القوائم بتتحدث كل 24 ساعة. إصلاحات دليل Bein (EPG). فتح التطبيق بيروح للرئيسية بس، وأيقونة التطبيق بترجع للرئيسية وتوقف التشغيل. تايل \"تطبيقاتي (داونلودر)\" في الإعدادات. تاريخ انتهاء الاشتراك فوق يمين الرئيسية. فتح أي قائمة مش لايف بيوقف التشغيل ويخفي المعاينة. شاشة إضافة/تعديل سيرفر بالتصميم الجديد (Xtream / M3U). زرار ← في قائمة القنوات بملء الشاشة بيقفل القائمة بس.\n© Ibrahim Sakr · جديد × جديد"
       },
-      "windowsVersionCode": 39,
-      "windowsVersionName": "0.11.2",
-      "windowsUrl": "https://mawja.surge.sh/Mawja-Windows.zip",
-      "windowsSetupUrl": "https://mawja.surge.sh/Mawja-Setup-0.11.2.exe",
+      "windowsVersionCode": 40,
+      "windowsVersionName": "0.12.0",
+      "windowsUrl": "https://mawja.surge.sh/Mawja-Setup-0.12.0.exe",
+      "windowsSetupUrl": "https://mawja.surge.sh/Mawja-Setup-0.12.0.exe",
       "windowsPayloadUrl": "https://mawja.surge.sh/mawja-windows-payload.zip",
-      "windowsPayloadSha256": "741fd0a62549d548958a662b890338a6a599473cba704632057a697c851ab4ec",
-      "windowsNotes": "التحديثات بتتنزل وتتطبق لوحدها وبيتقفل ويتفتح تلقائي. مش بيقطع أي قناة شغالة، بيستنى لحد ما توقف."
+      "windowsPayloadSha256": "3a997718e599905a0d94e2e79e9c510f150b7f24d0ceaca52b1732e81d1b6cbd",
+      "windowsNotes": "موجة للويندوز 0.12.0: شاشة إضافة/تعديل السيرفر بتصميم جديد (حقول في عمودين، أزرار ذهبي).\n© Ibrahim Sakr · جديد × جديد"
     },
     "com.jadeed.quran": {
       "versionCode": 46,
