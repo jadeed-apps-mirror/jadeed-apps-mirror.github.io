@@ -46,7 +46,7 @@
     {
       "name": "راديو جديد",
       "icon": "📻",
-      "version": "2.6",
+      "version": "2.7",
       "desc": "راديو جديد: تطبيق إذاعات من صفحة جديد × جديد.",
       "apk": "https://radio-jadeed.surge.sh/radio.apk",
       "short": "radio-jadeed.surge.sh/r.apk",
@@ -116,11 +116,11 @@
       }
     },
     "com.jadeed.radio": {
-      "versionCode": 19,
-      "versionName": "2.6",
+      "versionCode": 20,
+      "versionName": "2.7",
       "apkUrl": "https://radio-jadeed.surge.sh/radio.apk",
       "notes": {
-        "ar": "شعارات المحطات الرسمية في القايمة والإشعارات • صور المسلسلات في الدراما • زرار صوت منفصل للكتم وآخر للمستوى • أزرار المشغل بمقاس واحد • رفع صوت الموبايل يلغي الكتم تلقائيًا"
+        "ar": "شكل جديد للمحطات اللي مالهاش شعار • شعارات المحطات في شاشة العربية (Android Auto) • تبويب راديو أول قايمة العربية • تقليل سخونية الموبايل مع Android Auto"
       },
       "windowsUrl": "https://radio-jadeed.surge.sh/Radio-Jadeed-Setup-2.7.0.exe",
       "windowsVersionCode": 26,
